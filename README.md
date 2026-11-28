@@ -20,13 +20,13 @@ Mod ID: `bark_stairs`.
 - Straight, inner-corner, and outer-corner stair shapes.
 - Vanilla stair placement, upside-down stairs, and waterlogging.
 
-## Install
+## Requirements
 
 This branch targets **Minecraft 26.3**, **Java 25**, **Fabric Loader 0.20.1+**, and **Fabric API 0.165.0+26.3**.
 
-Put one matching JAR in `mods`. Biomes O’ Plenty is optional and enables its own wood variants.
+Biomes O’ Plenty is optional and enables its own wood variants.
 
-Wood Stairs adds blocks and items, so install the mod on both client and server when playing multiplayer.
+Required on both client and server.
 
 ## Built-in resource packs
 
