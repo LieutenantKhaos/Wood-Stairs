@@ -1,8 +1,8 @@
 # Wood Stairs — Fabric, Minecraft 26.2
 
-**Wood Stairs** adds wood stair variants with plank step surfaces and natural bark sides for every vanilla wood family, plus Biomes O' Plenty compatibility.
+Adds stairs with plank treads and bark sides for all 12 vanilla wood families and 14 Biomes O’ Plenty families.
 
-Maintained by **LieutenantKhaos**. Internal mod ID: `bark_stairs`.
+Mod ID: `bark_stairs`.
 
 ## Download
 
@@ -17,18 +17,14 @@ Maintained by **LieutenantKhaos**. Internal mod ID: `bark_stairs`.
 
 ## Features
 
-- 12 vanilla wood families and 14 Biomes O' Plenty wood families.
 - Straight, inner-corner, and outer-corner stair shapes.
 - Vanilla stair placement, upside-down stairs, and waterlogging.
-- Plank tops and vertical risers with bark on the exterior sides.
-- Optional built-in **Wood Stairs (Alternative)** pack for bark on the vertical risers.
-- Optional built-in **Wood Stairs (Programmer Art)** pack for classic textures.
 
 ## Install
 
 This branch targets **Minecraft 26.2**, **Java 25**, **Fabric Loader 0.19.3+**, and **Fabric API 0.156.0+26.2**.
 
-Download the mod JAR for your Minecraft version and put it in `mods`, replacing any earlier Wood Stairs JAR. Install only one version at a time. Biomes O' Plenty is optional; its wood stairs are registered only when it is installed.
+Put one matching JAR in `mods`. Biomes O’ Plenty is optional and enables its own wood variants.
 
 Wood Stairs adds blocks and items, so install the mod on both client and server when playing multiplayer.
 
@@ -52,7 +48,7 @@ If using Alternative and Programmer Art together, place **Alternative above Prog
 
 ![Wood Stairs with bark risers](docs/images/WoodStairs-bark-risers-labeled.png)
 
-The renders show all 26 wood families in outer / inner / straight order. Blockbench project files are not included.
+The previews show outer-corner, inner-corner, and straight stairs for each wood family.
 
 ## Build
 
