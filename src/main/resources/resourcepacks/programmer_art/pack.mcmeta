@@ -2,12 +2,12 @@
   "pack": {
     "description": "Bark Stairs - Programmer Art texture style",
     "min_format": [
-      97,
-      1
+      104,
+      0
     ],
     "max_format": [
-      97,
-      1
+      104,
+      0
     ]
   }
 }

@@ -1,4 +1,4 @@
-# Wood Stairs — Fabric, Minecraft 26.3
+# Wood Stairs — Fabric, Minecraft 26.4
 
 Adds stairs with plank treads and bark sides for all 12 vanilla wood families and 14 Biomes O’ Plenty families.
 
@@ -12,7 +12,7 @@ Mod ID: `bark_stairs`.
 
 | Minecraft | Mod version | Loader | Source |
 |---|---|---|---|
-| 26.3 | 1.1.0 | Fabric | [minecraft-26.3](https://github.com/LieutenantKhaos/Wood-Stairs/tree/minecraft-26.3) |
+| 26.4 | 1.2.0 | Fabric | [minecraft-26.4](https://github.com/LieutenantKhaos/Wood-Stairs/tree/minecraft-26.4) |
 | 26.2 | 1.0.0 | Fabric | [main](https://github.com/LieutenantKhaos/Wood-Stairs/tree/main) |
 
 ## Features
@@ -22,7 +22,7 @@ Mod ID: `bark_stairs`.
 
 ## Requirements
 
-This branch targets **Minecraft 26.3**, **Java 25**, **Fabric Loader 0.20.1+**, and **Fabric API 0.165.0+26.3**.
+This branch targets **Minecraft 26.4**, **Java 25**, **Fabric Loader 0.20.1+**, and **Fabric API 0.169.4+26.4**.
 
 Biomes O’ Plenty is optional and enables its own wood variants.
 
@@ -58,7 +58,7 @@ Windows: `gradlew.bat clean build`
 
 Other systems: `./gradlew clean build`
 
-Output: `build/libs/wood-stairs-1.1.0.jar`.
+Output: `build/libs/wood-stairs-1.2.0.jar`.
 
 Sources and resource definitions are under `src/main`. The Java entrypoint was recovered from the supplied compiled mod and rebuilt against Fabric; registry IDs and existing block behavior are retained.
 
